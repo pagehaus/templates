@@ -13,7 +13,7 @@ in a click and edit it in the browser.
 | <img src="screenshots/portfolio.png" width="320" alt="Portfolio template"> | **Portfolio**<br>Show your work: a grid of projects, an about page and a contact form for new clients. | [Preview](https://template-portfolio.pagehaus.site/) · [Files](plain/portfolio) |
 | <img src="screenshots/event.png" width="320" alt="Band or event template"> | **Band or event**<br>For a band, a festival or a club night: upcoming dates, an about page and a mailing-list sign-up. | [Preview](https://template-event.pagehaus.site/) · [Files](plain/event) |
 | <img src="screenshots/blog.png" width="320" alt="Blog template"> | **Blog**<br>A blog with posts, tags, an about page and an RSS feed. | [Preview](https://template-blog.pagehaus.site/) · [Files](plain/blog) |
-| <img src="screenshots/link-in-bio.png" width="320" alt="Link in bio template"> | **Link in bio**<br>One page with all your links, for your Instagram or TikTok bio: your photo, a line about you, and a button for each link. | [Preview](https://template-link-in-bio.pagehaus.site/) · [Files](plain/link-in-bio) |
+| <img src="screenshots/link-in-bio.png" width="320" alt="Link in bio template"> | **Link in bio**<br>One page with all your social profiles, for your Instagram or TikTok bio: your photo, a line about you, and a button for each link. | [Preview](https://template-link-in-bio.pagehaus.site/) · [Files](plain/link-in-bio) |
 
 ## Two versions of each
 
